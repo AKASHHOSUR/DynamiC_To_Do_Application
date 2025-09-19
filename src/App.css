@@ -13,3 +13,8 @@
   width: 33.33%;
   margin: 30px;
 }
+
+.app {
+  background: linear-gradient(to right top, #d3d3f3, #d7e0f8, #e2ebfb, #f1f5fc, #ffffff);
+  min-height: 100vh;
+}
